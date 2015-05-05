@@ -1,1 +1,1 @@
-Gère les connexions / modifications de comptes / verifications de tokens
+Gère les connexions / modifications de comptes / verifications de tokens (REST)
