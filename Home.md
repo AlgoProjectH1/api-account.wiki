@@ -1,0 +1,1 @@
+Gère les connexions / modifications de comptes / verifications de tokens
